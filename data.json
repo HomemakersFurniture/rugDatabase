@@ -1037089,66 +1037089,6 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Clayman",
-    "Size": "8' x 10'",
-    "Design ID": "Clayman",
-    "VPN": "1010137S",
-    "Primary Color": "",
-    "UPC": "024052967258",
-    "Retail": 589.99,
-    "product_id": "1010137S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1010137S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Gatwell",
-    "Size": "5' x 8'",
-    "Design ID": "Gatwell",
-    "VPN": "7957S",
-    "Primary Color": "",
-    "UPC": "024052872576",
-    "Retail": 99.99,
-    "product_id": "7957S",
-    "Image URL": "https://cdn.homemakers.com/ASHY7957S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Brickburgh",
-    "Size": "8' x 10'",
-    "Design ID": "Brickburgh",
-    "VPN": "13568S",
-    "Primary Color": "",
-    "UPC": "024052891591",
-    "Retail": 389.99,
-    "product_id": "13568S",
-    "Image URL": "https://cdn.homemakers.com/ASHY13568S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Gizela",
-    "Size": "5.3' x 7.3'",
-    "Design ID": "Gizela",
-    "VPN": "607344",
-    "Primary Color": "",
-    "UPC": "024052788419",
-    "Retail": 89.99,
-    "product_id": "607344",
-    "Image URL": "https://cdn.homemakers.com/ASHY607344_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Wyscott",
-    "Size": "8' x 10'",
-    "Design ID": "Wyscott",
-    "VPN": "310S",
-    "Primary Color": "",
-    "UPC": "024052788594",
-    "Retail": 309.99,
-    "product_id": "310S",
-    "Image URL": "https://cdn.homemakers.com/ASHY310S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
     "Collection Name": "Farrendale",
     "Size": "8' x 10'",
     "Design ID": "Farrendale",
@@ -1037173,15 +1037113,27 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Leesdale",
+    "Collection Name": "Clayman",
     "Size": "8' x 10'",
-    "Design ID": "Leesdale",
-    "VPN": "14322S",
+    "Design ID": "Clayman",
+    "VPN": "1010137S",
     "Primary Color": "",
-    "UPC": "024052872545",
-    "Retail": 299.99,
-    "product_id": "14322S",
-    "Image URL": "https://cdn.homemakers.com/ASHY14322S_A.webp"
+    "UPC": "024052967258",
+    "Retail": 589.99,
+    "product_id": "1010137S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1010137S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Nace",
+    "Size": "7.6' x 9.6'",
+    "Design ID": "Nace",
+    "VPN": "1006499S",
+    "Primary Color": "",
+    "UPC": "024052944020",
+    "Retail": 319.99,
+    "product_id": "1006499S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1006499S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1037245,18 +1037197,6 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Brickburgh",
-    "Size": "5' x 6.10'",
-    "Design ID": "Brickburgh",
-    "VPN": "13567S",
-    "Primary Color": "",
-    "UPC": "024052891607",
-    "Retail": 179.99,
-    "product_id": "13567S",
-    "Image URL": "https://cdn.homemakers.com/ASHY13567S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
     "Collection Name": "Gentor",
     "Size": "5' x 7'",
     "Design ID": "Gentor",
@@ -1037314,54 +1037254,6 @@
     "Retail": 159.99,
     "product_id": "1006502S",
     "Image URL": "https://cdn.homemakers.com/ASHY1006502S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Glennisman",
-    "Size": "8' x 10'",
-    "Design ID": "Glennisman",
-    "VPN": "1000354S",
-    "Primary Color": "",
-    "UPC": "024052924824",
-    "Retail": 199.99,
-    "product_id": "1000354S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1000354S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Vinlett",
-    "Size": "8' x 10'",
-    "Design ID": "Vinlett",
-    "VPN": "1000698S",
-    "Primary Color": "",
-    "UPC": "024052913903",
-    "Retail": 189.99,
-    "product_id": "1000698S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1000698S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Beritham",
-    "Size": "5' x 7'",
-    "Design ID": "Beritham",
-    "VPN": "1002279S",
-    "Primary Color": "",
-    "UPC": "024052924817",
-    "Retail": 99.99,
-    "product_id": "1002279S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1002279S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Gibbswell",
-    "Size": "5' x 7'",
-    "Design ID": "Gibbswell",
-    "VPN": "1006462S",
-    "Primary Color": "",
-    "UPC": "024052935509",
-    "Retail": 139.99,
-    "product_id": "1006462S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1006462S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1037437,66 +1037329,6 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Verland",
-    "Size": "4.9' x 6.9'",
-    "Design ID": "Verland",
-    "VPN": "1013691S",
-    "Primary Color": "",
-    "UPC": "024052933895",
-    "Retail": 69.99,
-    "product_id": "1013691S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1013691S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Rowbrook",
-    "Size": "9.2' x 12.6'",
-    "Design ID": "Rowbrook",
-    "VPN": "1017687S",
-    "Primary Color": "",
-    "UPC": "024052986839",
-    "Retail": 339.99,
-    "product_id": "1017687S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Waycotten",
-    "Size": "5' x 7'",
-    "Design ID": "Waycotten",
-    "VPN": "1017681S",
-    "Primary Color": "",
-    "UPC": "024052987065",
-    "Retail": 189.99,
-    "product_id": "1017681S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Cordner",
-    "Size": "5.3' x 7'",
-    "Design ID": "Cordner",
-    "VPN": "1017677S",
-    "Primary Color": "",
-    "UPC": "024052986952",
-    "Retail": 169.99,
-    "product_id": "1017677S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Worthbrook",
-    "Size": "7.10' x 9.10'",
-    "Design ID": "Worthbrook",
-    "VPN": "1017670S",
-    "Primary Color": "",
-    "UPC": "024052986693",
-    "Retail": 309.99,
-    "product_id": "1017670S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Ashley",
     "Collection Name": "Wyscott",
     "Size": "5' x 7'",
     "Design ID": "Wyscott",
@@ -1037521,6 +1037353,30 @@
   },
   {
     "Vendor": "Ashley",
+    "Collection Name": "Glennisman",
+    "Size": "8' x 10'",
+    "Design ID": "Glennisman",
+    "VPN": "1000354S",
+    "Primary Color": "",
+    "UPC": "024052924824",
+    "Retail": 199.99,
+    "product_id": "1000354S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1000354S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Vinlett",
+    "Size": "8' x 10'",
+    "Design ID": "Vinlett",
+    "VPN": "1000698S",
+    "Primary Color": "",
+    "UPC": "024052913903",
+    "Retail": 189.99,
+    "product_id": "1000698S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1000698S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
     "Collection Name": "Edrickhill",
     "Size": "5' x 7'",
     "Design ID": "Edrickhill",
@@ -1037530,6 +1037386,18 @@
     "Retail": 199.99,
     "product_id": "1002284S",
     "Image URL": "https://cdn.homemakers.com/ASHY1002284S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Beritham",
+    "Size": "5' x 7'",
+    "Design ID": "Beritham",
+    "VPN": "1002279S",
+    "Primary Color": "",
+    "UPC": "024052924817",
+    "Retail": 99.99,
+    "product_id": "1002279S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1002279S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1037557,6 +1037425,30 @@
   },
   {
     "Vendor": "Ashley",
+    "Collection Name": "Gibbswell",
+    "Size": "5' x 7'",
+    "Design ID": "Gibbswell",
+    "VPN": "1006462S",
+    "Primary Color": "",
+    "UPC": "024052935509",
+    "Retail": 139.99,
+    "product_id": "1006462S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1006462S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Jarrpage",
+    "Size": "5' x 7'",
+    "Design ID": "Jarrpage",
+    "VPN": "1009361S",
+    "Primary Color": "",
+    "UPC": "024052872064",
+    "Retail": 79.99,
+    "product_id": "1009361S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1009361S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
     "Collection Name": "Lambworth",
     "Size": "5.3' x 7'",
     "Design ID": "Lambworth",
@@ -1037569,18 +1037461,6 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Dallane",
-    "Size": "8' x 10'",
-    "Design ID": "Dallane",
-    "VPN": "5667S",
-    "Primary Color": "",
-    "UPC": "024052872408",
-    "Retail": 449.99,
-    "product_id": "5667S",
-    "Image URL": "https://cdn.homemakers.com/ASHY5667S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
     "Collection Name": "Bramshaw",
     "Size": "5' x 8'",
     "Design ID": "Bramshaw",
@@ -1037590,18 +1037470,6 @@
     "Retail": 139.99,
     "product_id": "13520S",
     "Image URL": "https://cdn.homemakers.com/ASHY13520S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Langwell",
-    "Size": "10' x 14'",
-    "Design ID": "Langwell",
-    "VPN": "13533S",
-    "Primary Color": "",
-    "UPC": "024052891355",
-    "Retail": 359.99,
-    "product_id": "13533S",
-    "Image URL": "https://cdn.homemakers.com/ASHY13533S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1037626,18 +1037494,6 @@
     "Retail": 219.99,
     "product_id": "1000393S",
     "Image URL": "https://cdn.homemakers.com/ASHY1000393S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Jarrpage",
-    "Size": "5' x 7'",
-    "Design ID": "Jarrpage",
-    "VPN": "1009361S",
-    "Primary Color": "",
-    "UPC": "024052872064",
-    "Retail": 79.99,
-    "product_id": "1009361S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1009361S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1037689,6 +1037545,18 @@
   },
   {
     "Vendor": "Ashley",
+    "Collection Name": "Verland",
+    "Size": "4.9' x 6.9'",
+    "Design ID": "Verland",
+    "VPN": "1013691S",
+    "Primary Color": "",
+    "UPC": "024052933895",
+    "Retail": 69.99,
+    "product_id": "1013691S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1013691S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
     "Collection Name": "Avanworths",
     "Size": "7.8' x 10'",
     "Design ID": "Avanworths",
@@ -1037698,6 +1037566,42 @@
     "Retail": 179.99,
     "product_id": "1013690S",
     "Image URL": "https://cdn.homemakers.com/ASHY1013690S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Rowbrook",
+    "Size": "9.2' x 12.6'",
+    "Design ID": "Rowbrook",
+    "VPN": "1017687S",
+    "Primary Color": "",
+    "UPC": "024052986839",
+    "Retail": 339.99,
+    "product_id": "1017687S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Waycotten",
+    "Size": "5' x 7'",
+    "Design ID": "Waycotten",
+    "VPN": "1017681S",
+    "Primary Color": "",
+    "UPC": "024052987065",
+    "Retail": 189.99,
+    "product_id": "1017681S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Cordner",
+    "Size": "5.3' x 7'",
+    "Design ID": "Cordner",
+    "VPN": "1017677S",
+    "Primary Color": "",
+    "UPC": "024052986952",
+    "Retail": 169.99,
+    "product_id": "1017677S",
+    "Image URL": ""
   },
   {
     "Vendor": "Ashley",
@@ -1037749,6 +1037653,18 @@
   },
   {
     "Vendor": "Ashley",
+    "Collection Name": "Worthbrook",
+    "Size": "7.10' x 9.10'",
+    "Design ID": "Worthbrook",
+    "VPN": "1017670S",
+    "Primary Color": "",
+    "UPC": "024052986693",
+    "Retail": 309.99,
+    "product_id": "1017670S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Ashley",
     "Collection Name": "Braymen",
     "Size": "9' x 12'",
     "Design ID": "Braymen",
@@ -1037761,27 +1037677,15 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Gerdie",
-    "Size": "5.3' x 7.3'",
-    "Design ID": "Gerdie",
-    "VPN": "607368",
+    "Collection Name": "Dallane",
+    "Size": "8' x 10'",
+    "Design ID": "Dallane",
+    "VPN": "5667S",
     "Primary Color": "",
-    "UPC": "024052788815",
-    "Retail": 89.99,
-    "product_id": "607368",
-    "Image URL": "https://cdn.homemakers.com/ASHY607368_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Hessland",
-    "Size": "5' x 7'",
-    "Design ID": "Hessland",
-    "VPN": "17857S",
-    "Primary Color": "",
-    "UPC": "024052913934",
-    "Retail": 89.99,
-    "product_id": "17857S",
-    "Image URL": "https://cdn.homemakers.com/ASHY17857S_A.webp"
+    "UPC": "024052872408",
+    "Retail": 449.99,
+    "product_id": "5667S",
+    "Image URL": "https://cdn.homemakers.com/ASHY5667S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1037797,18 +1037701,6 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Kilkenny",
-    "Size": "5.3' x 7.3'",
-    "Design ID": "Kilkenny",
-    "VPN": "671569",
-    "Primary Color": "",
-    "UPC": "024052788327",
-    "Retail": 99.99,
-    "product_id": "671569",
-    "Image URL": "https://cdn.homemakers.com/ASHY671569_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
     "Collection Name": "Elaning",
     "Size": "8' x 10'",
     "Design ID": "Elaning",
@@ -1037818,6 +1037710,18 @@
     "Retail": 209.99,
     "product_id": "14341S",
     "Image URL": "https://cdn.homemakers.com/ASHY14341S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Hessland",
+    "Size": "5' x 7'",
+    "Design ID": "Hessland",
+    "VPN": "17857S",
+    "Primary Color": "",
+    "UPC": "024052913934",
+    "Retail": 89.99,
+    "product_id": "17857S",
+    "Image URL": "https://cdn.homemakers.com/ASHY17857S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1037941,6 +1037845,18 @@
   },
   {
     "Vendor": "Ashley",
+    "Collection Name": "Kilkenny",
+    "Size": "5.3' x 7.3'",
+    "Design ID": "Kilkenny",
+    "VPN": "671569",
+    "Primary Color": "",
+    "UPC": "024052788327",
+    "Retail": 99.99,
+    "product_id": "671569",
+    "Image URL": "https://cdn.homemakers.com/ASHY671569_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
     "Collection Name": "Guintte",
     "Size": "8.2' x 9.6'",
     "Design ID": "Guintte",
@@ -1037977,30 +1037893,6 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Leonelle",
-    "Size": "7.10' x 10'",
-    "Design ID": "Leonelle",
-    "VPN": "607369",
-    "Primary Color": "",
-    "UPC": "024052788570",
-    "Retail": 199.99,
-    "product_id": "607369",
-    "Image URL": "https://cdn.homemakers.com/ASHY607369_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Kencher",
-    "Size": "5' x 8'",
-    "Design ID": "Kencher",
-    "VPN": "13561S",
-    "Primary Color": "",
-    "UPC": "024052891454",
-    "Retail": 169.99,
-    "product_id": "13561S",
-    "Image URL": "https://cdn.homemakers.com/ASHY13561S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
     "Collection Name": "Davismour",
     "Size": "5' x 7'",
     "Design ID": "Davismour",
@@ -1038022,6 +1037914,30 @@
     "Retail": 89.99,
     "product_id": "1006468S",
     "Image URL": "https://cdn.homemakers.com/ASHY1006468S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Leonelle",
+    "Size": "7.10' x 10'",
+    "Design ID": "Leonelle",
+    "VPN": "607369",
+    "Primary Color": "",
+    "UPC": "024052788570",
+    "Retail": 199.99,
+    "product_id": "607369",
+    "Image URL": "https://cdn.homemakers.com/ASHY607369_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Kencher",
+    "Size": "5' x 8'",
+    "Design ID": "Kencher",
+    "VPN": "13561S",
+    "Primary Color": "",
+    "UPC": "024052891454",
+    "Retail": 169.99,
+    "product_id": "13561S",
+    "Image URL": "https://cdn.homemakers.com/ASHY13561S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1038097,42 +1038013,6 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Kilkenny",
-    "Size": "7.10' x 10.2'",
-    "Design ID": "Kilkenny",
-    "VPN": "671570",
-    "Primary Color": "",
-    "UPC": "024052788310",
-    "Retail": 209.99,
-    "product_id": "671570",
-    "Image URL": "https://cdn.homemakers.com/ASHY671570_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Davismour",
-    "Size": "7.8' x 10'",
-    "Design ID": "Davismour",
-    "VPN": "1006507S",
-    "Primary Color": "",
-    "UPC": "024052944198",
-    "Retail": 339.99,
-    "product_id": "1006507S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1006507S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Torinette",
-    "Size": "7.8' x 9.8'",
-    "Design ID": "Torinette",
-    "VPN": "1013699S",
-    "Primary Color": "",
-    "UPC": "024052967333",
-    "Retail": 209.99,
-    "product_id": "1013699S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1013699S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
     "Collection Name": "Elderland",
     "Size": "4.9' x 6.9'",
     "Design ID": "Elderland",
@@ -1038145,15 +1038025,15 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Gerdie",
-    "Size": "7.10' x 10'",
-    "Design ID": "Gerdie",
-    "VPN": "607365",
+    "Collection Name": "Worthbrook",
+    "Size": "5' x 7'",
+    "Design ID": "Worthbrook",
+    "VPN": "1017669S",
     "Primary Color": "",
-    "UPC": "024052788808",
-    "Retail": 179.99,
-    "product_id": "607365",
-    "Image URL": "https://cdn.homemakers.com/ASHY607365_A.webp"
+    "UPC": "024052986709",
+    "Retail": 149.99,
+    "product_id": "1017669S",
+    "Image URL": ""
   },
   {
     "Vendor": "Ashley",
@@ -1038169,6 +1038049,18 @@
   },
   {
     "Vendor": "Ashley",
+    "Collection Name": "Kilkenny",
+    "Size": "7.10' x 10.2'",
+    "Design ID": "Kilkenny",
+    "VPN": "671570",
+    "Primary Color": "",
+    "UPC": "024052788310",
+    "Retail": 209.99,
+    "product_id": "671570",
+    "Image URL": "https://cdn.homemakers.com/ASHY671570_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
     "Collection Name": "Bramshaw",
     "Size": "8' x 10'",
     "Design ID": "Bramshaw",
@@ -1038178,6 +1038070,18 @@
     "Retail": 299.99,
     "product_id": "13522S",
     "Image URL": "https://cdn.homemakers.com/ASHY13522S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Gerdie",
+    "Size": "7.10' x 10'",
+    "Design ID": "Gerdie",
+    "VPN": "607365",
+    "Primary Color": "",
+    "UPC": "024052788808",
+    "Retail": 179.99,
+    "product_id": "607365",
+    "Image URL": "https://cdn.homemakers.com/ASHY607365_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1038217,6 +1038121,18 @@
   },
   {
     "Vendor": "Ashley",
+    "Collection Name": "Torinette",
+    "Size": "7.8' x 9.8'",
+    "Design ID": "Torinette",
+    "VPN": "1013699S",
+    "Primary Color": "",
+    "UPC": "024052967333",
+    "Retail": 209.99,
+    "product_id": "1013699S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1013699S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
     "Collection Name": "Avanworths",
     "Size": "5.2' x 7'",
     "Design ID": "Avanworths",
@@ -1038226,18 +1038142,6 @@
     "Retail": 89.99,
     "product_id": "1013682S",
     "Image URL": "https://cdn.homemakers.com/ASHY1013682S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Worthbrook",
-    "Size": "5' x 7'",
-    "Design ID": "Worthbrook",
-    "VPN": "1017669S",
-    "Primary Color": "",
-    "UPC": "024052986709",
-    "Retail": 149.99,
-    "product_id": "1017669S",
-    "Image URL": ""
   },
   {
     "Vendor": "Ashley",
@@ -1038253,18 +1038157,6 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Guintte",
-    "Size": "5' x 7'",
-    "Design ID": "Guintte",
-    "VPN": "313S",
-    "Primary Color": "",
-    "UPC": "024052535501",
-    "Retail": 119.99,
-    "product_id": "313S",
-    "Image URL": "https://cdn.homemakers.com/ASHY313S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
     "Collection Name": "Faelyn",
     "Size": "8' x 10'",
     "Design ID": "Faelyn",
@@ -1038274,6 +1038166,18 @@
     "Retail": 309.99,
     "product_id": "304S",
     "Image URL": "https://cdn.homemakers.com/ASHY304S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Leesdale",
+    "Size": "5' x 7'",
+    "Design ID": "Leesdale",
+    "VPN": "14321S",
+    "Primary Color": "",
+    "UPC": "024052872552",
+    "Retail": 139.99,
+    "product_id": "14321S",
+    "Image URL": "https://cdn.homemakers.com/ASHY14321S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1038310,18 +1038214,6 @@
     "Retail": 439.99,
     "product_id": "1002285S",
     "Image URL": "https://cdn.homemakers.com/ASHY1002285S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Arlenmont",
-    "Size": "7.6' x 9.6'",
-    "Design ID": "Arlenmont",
-    "VPN": "1006501S",
-    "Primary Color": "",
-    "UPC": "024052944051",
-    "Retail": 329.99,
-    "product_id": "1006501S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1006501S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1038442,18 +1038334,6 @@
     "Retail": 699.99,
     "product_id": "13574S",
     "Image URL": "https://cdn.homemakers.com/ASHY13574S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Leesdale",
-    "Size": "5' x 7'",
-    "Design ID": "Leesdale",
-    "VPN": "14321S",
-    "Primary Color": "",
-    "UPC": "024052872552",
-    "Retail": 139.99,
-    "product_id": "14321S",
-    "Image URL": "https://cdn.homemakers.com/ASHY14321S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1038601,6 +1038481,18 @@
   },
   {
     "Vendor": "Ashley",
+    "Collection Name": "Ivygail",
+    "Size": "5' x 7'",
+    "Design ID": "Ivygail",
+    "VPN": "5583S",
+    "Primary Color": "",
+    "UPC": "024052809589",
+    "Retail": 79.99,
+    "product_id": "5583S",
+    "Image URL": "https://cdn.homemakers.com/ASHY5583S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
     "Collection Name": "Anburgh",
     "Size": "8' x 10'",
     "Design ID": "Anburgh",
@@ -1038610,6 +1038502,18 @@
     "Retail": 279.99,
     "product_id": "1000396S",
     "Image URL": "https://cdn.homemakers.com/ASHY1000396S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Leningston",
+    "Size": "8' x 10'",
+    "Design ID": "Leningston",
+    "VPN": "1000699S",
+    "Primary Color": "",
+    "UPC": "024052913941",
+    "Retail": 189.99,
+    "product_id": "1000699S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1000699S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1038661,18 +1038565,6 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Ivygail",
-    "Size": "5' x 7'",
-    "Design ID": "Ivygail",
-    "VPN": "5583S",
-    "Primary Color": "",
-    "UPC": "024052809589",
-    "Retail": 79.99,
-    "product_id": "5583S",
-    "Image URL": "https://cdn.homemakers.com/ASHY5583S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
     "Collection Name": "Bramshaw",
     "Size": "10' x 14'",
     "Design ID": "Bramshaw",
@@ -1038682,18 +1038574,6 @@
     "Retail": 539.99,
     "product_id": "13524S",
     "Image URL": "https://cdn.homemakers.com/ASHY13524S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Leningston",
-    "Size": "8' x 10'",
-    "Design ID": "Leningston",
-    "VPN": "1000699S",
-    "Primary Color": "",
-    "UPC": "024052913941",
-    "Retail": 189.99,
-    "product_id": "1000699S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1000699S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1038769,6 +1038649,18 @@
   },
   {
     "Vendor": "Ashley",
+    "Collection Name": "Gatwell",
+    "Size": "5' x 8'",
+    "Design ID": "Gatwell",
+    "VPN": "7957S",
+    "Primary Color": "",
+    "UPC": "024052872576",
+    "Retail": 99.99,
+    "product_id": "7957S",
+    "Image URL": "https://cdn.homemakers.com/ASHY7957S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
     "Collection Name": "Sethburn",
     "Size": "7.9' x 9.7'",
     "Design ID": "Sethburn",
@@ -1038778,18 +1038670,6 @@
     "Retail": 169.99,
     "product_id": "7993S",
     "Image URL": "https://cdn.homemakers.com/ASHY7993S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Nace",
-    "Size": "7.6' x 9.6'",
-    "Design ID": "Nace",
-    "VPN": "1006499S",
-    "Primary Color": "",
-    "UPC": "024052944020",
-    "Retail": 319.99,
-    "product_id": "1006499S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1006499S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1038814,6 +1038694,18 @@
     "Retail": 139.99,
     "product_id": "5584S",
     "Image URL": "https://cdn.homemakers.com/ASHY5584S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Langwell",
+    "Size": "5.2' x 6.9'",
+    "Design ID": "Langwell",
+    "VPN": "13531S",
+    "Primary Color": "",
+    "UPC": "024052891379",
+    "Retail": 99.99,
+    "product_id": "13531S",
+    "Image URL": "https://cdn.homemakers.com/ASHY13531S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1038874,18 +1038766,6 @@
     "Retail": 419.99,
     "product_id": "1017683S",
     "Image URL": ""
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Langwell",
-    "Size": "5.2' x 6.9'",
-    "Design ID": "Langwell",
-    "VPN": "13531S",
-    "Primary Color": "",
-    "UPC": "024052891379",
-    "Retail": 99.99,
-    "product_id": "13531S",
-    "Image URL": "https://cdn.homemakers.com/ASHY13531S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1039081,6 +1038961,30 @@
   },
   {
     "Vendor": "Ashley",
+    "Collection Name": "Mazatl",
+    "Size": "5.3' x 7.3'",
+    "Design ID": "Mazatl",
+    "VPN": "607379",
+    "Primary Color": "",
+    "UPC": "024052788303",
+    "Retail": 99.99,
+    "product_id": "607379",
+    "Image URL": "https://cdn.homemakers.com/ASHY607379_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Jossland",
+    "Size": "8' x 10'",
+    "Design ID": "Jossland",
+    "VPN": "1000336S",
+    "Primary Color": "",
+    "UPC": "024052891614",
+    "Retail": 389.99,
+    "product_id": "1000336S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1000336S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
     "Collection Name": "Jossland",
     "Size": "5' x 7'",
     "Design ID": "Jossland",
@@ -1039174,30 +1039078,6 @@
     "Retail": 579.99,
     "product_id": "1017684S",
     "Image URL": ""
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Mazatl",
-    "Size": "5.3' x 7.3'",
-    "Design ID": "Mazatl",
-    "VPN": "607379",
-    "Primary Color": "",
-    "UPC": "024052788303",
-    "Retail": 99.99,
-    "product_id": "607379",
-    "Image URL": "https://cdn.homemakers.com/ASHY607379_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
-    "Collection Name": "Jossland",
-    "Size": "8' x 10'",
-    "Design ID": "Jossland",
-    "VPN": "1000336S",
-    "Primary Color": "",
-    "UPC": "024052891614",
-    "Retail": 389.99,
-    "product_id": "1000336S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1000336S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1039320,76 +1039200,124 @@
     "Image URL": "https://cdn.homemakers.com/ASHY1009529S_A.webp"
   },
   {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Brunsville1-CTOR",
-    "Size": "5.3' x 7.6'",
-    "Design ID": "Brunsville1-CTOR",
-    "VPN": "577831",
-    "Primary Color": "",
-    "UPC": "038698975874",
-    "Retail": 89.99,
-    "product_id": "577831",
-    "Image URL": "https://cdn.homemakers.com/CTOR577831_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Belmont2-CTOR",
-    "Size": "7.6' x 9.6'",
-    "Design ID": "Belmont2-CTOR",
-    "VPN": "678889",
-    "Primary Color": "",
-    "UPC": "194216013845",
-    "Retail": 269.99,
-    "product_id": "678889",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Ledyard2-CTOR",
-    "Size": "7.10' x 9.10'",
-    "Design ID": "Ledyard2-CTOR",
-    "VPN": "577934",
-    "Primary Color": "",
-    "UPC": "038698976123",
-    "Retail": 199.99,
-    "product_id": "577934",
-    "Image URL": "https://cdn.homemakers.com/CTOR577934_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Monty-CTOR",
-    "Size": "7.10' x 9.10'",
-    "Design ID": "Monty-CTOR",
-    "VPN": "14064S",
-    "Primary Color": "",
-    "UPC": "194216099160",
-    "Retail": 319.99,
-    "product_id": "14064S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14064S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Angelo1-CTOR",
+    "Vendor": "Ashley",
+    "Collection Name": "Brickburgh",
     "Size": "8' x 10'",
-    "Design ID": "Angelo1-CTOR",
-    "VPN": "1003456S",
+    "Design ID": "Brickburgh",
+    "VPN": "13568S",
     "Primary Color": "",
-    "UPC": "194216163724",
-    "Retail": 439.99,
-    "product_id": "1003456S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1003456S_A.webp"
+    "UPC": "024052891591",
+    "Retail": 389.99,
+    "product_id": "13568S",
+    "Image URL": "https://cdn.homemakers.com/ASHY13568S_A.webp"
   },
   {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Callum1-CTOR",
-    "Size": "5' x 8'",
-    "Design ID": "Callum1-CTOR",
-    "VPN": "1008669S",
+    "Vendor": "Ashley",
+    "Collection Name": "Gizela",
+    "Size": "5.3' x 7.3'",
+    "Design ID": "Gizela",
+    "VPN": "607344",
     "Primary Color": "",
-    "UPC": "194216181315",
-    "Retail": 239.99,
-    "product_id": "1008669S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1008669S_A.webp"
+    "UPC": "024052788419",
+    "Retail": 89.99,
+    "product_id": "607344",
+    "Image URL": "https://cdn.homemakers.com/ASHY607344_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Wyscott",
+    "Size": "8' x 10'",
+    "Design ID": "Wyscott",
+    "VPN": "310S",
+    "Primary Color": "",
+    "UPC": "024052788594",
+    "Retail": 309.99,
+    "product_id": "310S",
+    "Image URL": "https://cdn.homemakers.com/ASHY310S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Leesdale",
+    "Size": "8' x 10'",
+    "Design ID": "Leesdale",
+    "VPN": "14322S",
+    "Primary Color": "",
+    "UPC": "024052872545",
+    "Retail": 299.99,
+    "product_id": "14322S",
+    "Image URL": "https://cdn.homemakers.com/ASHY14322S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Brickburgh",
+    "Size": "5' x 6.10'",
+    "Design ID": "Brickburgh",
+    "VPN": "13567S",
+    "Primary Color": "",
+    "UPC": "024052891607",
+    "Retail": 179.99,
+    "product_id": "13567S",
+    "Image URL": "https://cdn.homemakers.com/ASHY13567S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Langwell",
+    "Size": "10' x 14'",
+    "Design ID": "Langwell",
+    "VPN": "13533S",
+    "Primary Color": "",
+    "UPC": "024052891355",
+    "Retail": 359.99,
+    "product_id": "13533S",
+    "Image URL": "https://cdn.homemakers.com/ASHY13533S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Gerdie",
+    "Size": "5.3' x 7.3'",
+    "Design ID": "Gerdie",
+    "VPN": "607368",
+    "Primary Color": "",
+    "UPC": "024052788815",
+    "Retail": 89.99,
+    "product_id": "607368",
+    "Image URL": "https://cdn.homemakers.com/ASHY607368_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Davismour",
+    "Size": "7.8' x 10'",
+    "Design ID": "Davismour",
+    "VPN": "1006507S",
+    "Primary Color": "",
+    "UPC": "024052944198",
+    "Retail": 339.99,
+    "product_id": "1006507S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1006507S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Guintte",
+    "Size": "5' x 7'",
+    "Design ID": "Guintte",
+    "VPN": "313S",
+    "Primary Color": "",
+    "UPC": "024052535501",
+    "Retail": 119.99,
+    "product_id": "313S",
+    "Image URL": "https://cdn.homemakers.com/ASHY313S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Arlenmont",
+    "Size": "7.6' x 9.6'",
+    "Design ID": "Arlenmont",
+    "VPN": "1006501S",
+    "Primary Color": "",
+    "UPC": "024052944051",
+    "Retail": 329.99,
+    "product_id": "1006501S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1006501S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1039402,462 +1039330,6 @@
     "Retail": 89.99,
     "product_id": "577828",
     "Image URL": "https://cdn.homemakers.com/CTOR577828_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Chantal1-CTOR",
-    "Size": "5' x 8'",
-    "Design ID": "Chantal1-CTOR",
-    "VPN": "15344S",
-    "Primary Color": "",
-    "UPC": "194216063789",
-    "Retail": 129.99,
-    "product_id": "15344S",
-    "Image URL": "https://cdn.homemakers.com/CTOR15344S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Dunkerton2-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Dunkerton2-CTOR",
-    "VPN": "1017339S",
-    "Primary Color": "",
-    "UPC": "194216205479",
-    "Retail": 289.99,
-    "product_id": "1017339S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Lani-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Lani-CTOR",
-    "VPN": "1017469S",
-    "Primary Color": "",
-    "UPC": "194216051656",
-    "Retail": 199.99,
-    "product_id": "1017469S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Avola-CTOR",
-    "Size": "5.3' x 7.7'",
-    "Design ID": "Avola-CTOR",
-    "VPN": "1017459S",
-    "Primary Color": "",
-    "UPC": "038698937254",
-    "Retail": 129.99,
-    "product_id": "1017459S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Pedro-CTOR",
-    "Size": "9' x 12'",
-    "Design ID": "Pedro-CTOR",
-    "VPN": "1017118S",
-    "Primary Color": "",
-    "UPC": "194216204175",
-    "Retail": 599.99,
-    "product_id": "1017118S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Azirah-CTOR",
-    "Size": "7.10' x 9.10'",
-    "Design ID": "Azirah-CTOR",
-    "VPN": "14518S",
-    "Primary Color": "",
-    "UPC": "194216062195",
-    "Retail": 429.99,
-    "product_id": "14518S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14518S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Tidewater-CTOR",
-    "Size": "5' x 8'",
-    "Design ID": "Tidewater-CTOR",
-    "VPN": "1003437S",
-    "Primary Color": "",
-    "UPC": "194216163632",
-    "Retail": 189.99,
-    "product_id": "1003437S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1003437S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Piper-CTOR",
-    "Size": "6.6' x 9.6'",
-    "Design ID": "Piper-CTOR",
-    "VPN": "1017384S",
-    "Primary Color": "",
-    "UPC": "194216205905",
-    "Retail": 299.99,
-    "product_id": "1017384S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Rainier6-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Rainier6-CTOR",
-    "VPN": "1017375S",
-    "Primary Color": "",
-    "UPC": "194216205820",
-    "Retail": 249.99,
-    "product_id": "1017375S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Nicole-CTOR",
-    "Size": "5.3' x 7.6'",
-    "Design ID": "Nicole-CTOR",
-    "VPN": "577945",
-    "Primary Color": "",
-    "UPC": "038698975911",
-    "Retail": 89.99,
-    "product_id": "577945",
-    "Image URL": "https://cdn.homemakers.com/CTOR577945_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Dunkerton6-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Dunkerton6-CTOR",
-    "VPN": "1017337S",
-    "Primary Color": "",
-    "UPC": "194216205462",
-    "Retail": 289.99,
-    "product_id": "1017337S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Lizbeth-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Lizbeth-CTOR",
-    "VPN": "1017475S",
-    "Primary Color": "",
-    "UPC": "038698757999",
-    "Retail": 199.99,
-    "product_id": "1017475S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Maisie-CTOR",
-    "Size": "9' x 12'",
-    "Design ID": "Maisie-CTOR",
-    "VPN": "1006274S",
-    "Primary Color": "",
-    "UPC": "194216177400",
-    "Retail": 559.99,
-    "product_id": "1006274S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1006274S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Vidda2-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Vidda2-CTOR",
-    "VPN": "1017380S",
-    "Primary Color": "",
-    "UPC": "194216205875",
-    "Retail": 299.99,
-    "product_id": "1017380S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Rainier7-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Rainier7-CTOR",
-    "VPN": "1017373S",
-    "Primary Color": "",
-    "UPC": "194216205806",
-    "Retail": 249.99,
-    "product_id": "1017373S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Longfloats-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Longfloats-CTOR",
-    "VPN": "1017463S",
-    "Primary Color": "",
-    "UPC": "038698846075",
-    "Retail": 199.99,
-    "product_id": "1017463S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Reynell1-CTOR",
-    "Size": "6.7' x 9'",
-    "Design ID": "Reynell1-CTOR",
-    "VPN": "1017366S",
-    "Primary Color": "",
-    "UPC": "194216205745",
-    "Retail": 319.99,
-    "product_id": "1017366S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Cumulus1-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Cumulus1-CTOR",
-    "VPN": "1017365S",
-    "Primary Color": "",
-    "UPC": "194216205721",
-    "Retail": 379.99,
-    "product_id": "1017365S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Gia-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Gia-CTOR",
-    "VPN": "1017342S",
-    "Primary Color": "",
-    "UPC": "194216205493",
-    "Retail": 289.99,
-    "product_id": "1017342S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Lewis-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Lewis-CTOR",
-    "VPN": "1017473S",
-    "Primary Color": "",
-    "UPC": "038698757937",
-    "Retail": 199.99,
-    "product_id": "1017473S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Lalette-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Lalette-CTOR",
-    "VPN": "1017468S",
-    "Primary Color": "",
-    "UPC": "194216051557",
-    "Retail": 199.99,
-    "product_id": "1017468S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Bryson-CTOR",
-    "Size": "9' x 12'",
-    "Design ID": "Bryson-CTOR",
-    "VPN": "1017117S",
-    "Primary Color": "",
-    "UPC": "194216204168",
-    "Retail": 599.99,
-    "product_id": "1017117S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Reynell2-CTOR",
-    "Size": "6.7' x 9'",
-    "Design ID": "Reynell2-CTOR",
-    "VPN": "1017367S",
-    "Primary Color": "",
-    "UPC": "194216205752",
-    "Retail": 319.99,
-    "product_id": "1017367S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Leighton-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Leighton-CTOR",
-    "VPN": "1017362S",
-    "Primary Color": "",
-    "UPC": "194216205691",
-    "Retail": 409.99,
-    "product_id": "1017362S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Neola-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Neola-CTOR",
-    "VPN": "1017261S",
-    "Primary Color": "",
-    "UPC": "194216047024",
-    "Retail": 399.99,
-    "product_id": "1017261S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Rabbit-CTOR",
-    "Size": "6.6' x 9.6'",
-    "Design ID": "Rabbit-CTOR",
-    "VPN": "1017381S",
-    "Primary Color": "",
-    "UPC": "194216205882",
-    "Retail": 279.99,
-    "product_id": "1017381S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Dunkerton4-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Dunkerton4-CTOR",
-    "VPN": "1017340S",
-    "Primary Color": "",
-    "UPC": "194216205509",
-    "Retail": 289.99,
-    "product_id": "1017340S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Cumulus2-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Cumulus2-CTOR",
-    "VPN": "1017383S",
-    "Primary Color": "",
-    "UPC": "194216205738",
-    "Retail": 379.99,
-    "product_id": "1017383S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Wesley1-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Wesley1-CTOR",
-    "VPN": "1017371S",
-    "Primary Color": "",
-    "UPC": "194216205783",
-    "Retail": 339.99,
-    "product_id": "1017371S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Olinda-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Olinda-CTOR",
-    "VPN": "1017347S",
-    "Primary Color": "",
-    "UPC": "194216205578",
-    "Retail": 389,
-    "product_id": "1017347S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Adley2-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Adley2-CTOR",
-    "VPN": "1017260S",
-    "Primary Color": "",
-    "UPC": "194216065097",
-    "Retail": 399.99,
-    "product_id": "1017260S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Sidra-CTOR",
-    "Size": "7.10' x 9.10'",
-    "Design ID": "Sidra-CTOR",
-    "VPN": "1017462S",
-    "Primary Color": "",
-    "UPC": "038698937551",
-    "Retail": 259.99,
-    "product_id": "1017462S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Sidra-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Sidra-CTOR",
-    "VPN": "1017461S",
-    "Primary Color": "",
-    "UPC": "038698937407",
-    "Retail": 199.99,
-    "product_id": "1017461S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Avola-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Avola-CTOR",
-    "VPN": "1017458S",
-    "Primary Color": "",
-    "UPC": "038698937353",
-    "Retail": 199.99,
-    "product_id": "1017458S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Minot2-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Minot2-CTOR",
-    "VPN": "1017451S",
-    "Primary Color": "",
-    "UPC": "038698937377",
-    "Retail": 199.99,
-    "product_id": "1017451S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Mtvernon-CTOR",
-    "Size": "9.10' x 12.10'",
-    "Design ID": "Mtvernon-CTOR",
-    "VPN": "1017116S",
-    "Primary Color": "",
-    "UPC": "194216204151",
-    "Retail": 599.99,
-    "product_id": "1017116S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Wesley2-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Wesley2-CTOR",
-    "VPN": "1017372S",
-    "Primary Color": "",
-    "UPC": "194216205790",
-    "Retail": 339.99,
-    "product_id": "1017372S",
-    "Image URL": ""
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Zanetta-CTOR",
-    "Size": "6.7' x 9.6'",
-    "Design ID": "Zanetta-CTOR",
-    "VPN": "1017333S",
-    "Primary Color": "",
-    "UPC": "194216205431",
-    "Retail": 409.99,
-    "product_id": "1017333S",
-    "Image URL": ""
   },
   {
     "Vendor": "Central Oriental",
@@ -1040281,6 +1039753,174 @@
   },
   {
     "Vendor": "Central Oriental",
+    "Collection Name": "Cumulus2-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Cumulus2-CTOR",
+    "VPN": "1017383S",
+    "Primary Color": "",
+    "UPC": "194216205738",
+    "Retail": 379.99,
+    "product_id": "1017383S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Wesley1-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Wesley1-CTOR",
+    "VPN": "1017371S",
+    "Primary Color": "",
+    "UPC": "194216205783",
+    "Retail": 339.99,
+    "product_id": "1017371S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Olinda-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Olinda-CTOR",
+    "VPN": "1017347S",
+    "Primary Color": "",
+    "UPC": "194216205578",
+    "Retail": 389,
+    "product_id": "1017347S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Adley2-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Adley2-CTOR",
+    "VPN": "1017260S",
+    "Primary Color": "",
+    "UPC": "194216065097",
+    "Retail": 399.99,
+    "product_id": "1017260S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Sidra-CTOR",
+    "Size": "7.10' x 9.10'",
+    "Design ID": "Sidra-CTOR",
+    "VPN": "1017462S",
+    "Primary Color": "",
+    "UPC": "038698937551",
+    "Retail": 259.99,
+    "product_id": "1017462S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Sidra-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Sidra-CTOR",
+    "VPN": "1017461S",
+    "Primary Color": "",
+    "UPC": "038698937407",
+    "Retail": 199.99,
+    "product_id": "1017461S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Avola-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Avola-CTOR",
+    "VPN": "1017458S",
+    "Primary Color": "",
+    "UPC": "038698937353",
+    "Retail": 199.99,
+    "product_id": "1017458S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Minot2-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Minot2-CTOR",
+    "VPN": "1017451S",
+    "Primary Color": "",
+    "UPC": "038698937377",
+    "Retail": 199.99,
+    "product_id": "1017451S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Mtvernon-CTOR",
+    "Size": "9.10' x 12.10'",
+    "Design ID": "Mtvernon-CTOR",
+    "VPN": "1017116S",
+    "Primary Color": "",
+    "UPC": "194216204151",
+    "Retail": 599.99,
+    "product_id": "1017116S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Wesley2-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Wesley2-CTOR",
+    "VPN": "1017372S",
+    "Primary Color": "",
+    "UPC": "194216205790",
+    "Retail": 339.99,
+    "product_id": "1017372S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Zanetta-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Zanetta-CTOR",
+    "VPN": "1017333S",
+    "Primary Color": "",
+    "UPC": "194216205431",
+    "Retail": 409.99,
+    "product_id": "1017333S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Monty-CTOR",
+    "Size": "7.10' x 9.10'",
+    "Design ID": "Monty-CTOR",
+    "VPN": "14064S",
+    "Primary Color": "",
+    "UPC": "194216099160",
+    "Retail": 319.99,
+    "product_id": "14064S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14064S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Angelo1-CTOR",
+    "Size": "8' x 10'",
+    "Design ID": "Angelo1-CTOR",
+    "VPN": "1003456S",
+    "Primary Color": "",
+    "UPC": "194216163724",
+    "Retail": 439.99,
+    "product_id": "1003456S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1003456S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Callum1-CTOR",
+    "Size": "5' x 8'",
+    "Design ID": "Callum1-CTOR",
+    "VPN": "1008669S",
+    "Primary Color": "",
+    "UPC": "194216181315",
+    "Retail": 239.99,
+    "product_id": "1008669S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1008669S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
     "Collection Name": "Raquel1-CTOR",
     "Size": "5' x 8'",
     "Design ID": "Raquel1-CTOR",
@@ -1040533,27 +1040173,351 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Belgian1-CTOR",
-    "Size": "5' x 7'",
-    "Design ID": "Belgian1-CTOR",
-    "VPN": "14396S",
+    "Collection Name": "Chantal1-CTOR",
+    "Size": "5' x 8'",
+    "Design ID": "Chantal1-CTOR",
+    "VPN": "15344S",
     "Primary Color": "",
-    "UPC": "194216145430",
-    "Retail": 229.99,
-    "product_id": "14396S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14396S_A.webp"
+    "UPC": "194216063789",
+    "Retail": 129.99,
+    "product_id": "15344S",
+    "Image URL": "https://cdn.homemakers.com/CTOR15344S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Dunkerton2-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Dunkerton2-CTOR",
+    "VPN": "1017339S",
+    "Primary Color": "",
+    "UPC": "194216205479",
+    "Retail": 289.99,
+    "product_id": "1017339S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Lani-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Lani-CTOR",
+    "VPN": "1017469S",
+    "Primary Color": "",
+    "UPC": "194216051656",
+    "Retail": 199.99,
+    "product_id": "1017469S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Avola-CTOR",
+    "Size": "5.3' x 7.7'",
+    "Design ID": "Avola-CTOR",
+    "VPN": "1017459S",
+    "Primary Color": "",
+    "UPC": "038698937254",
+    "Retail": 129.99,
+    "product_id": "1017459S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Pedro-CTOR",
+    "Size": "9' x 12'",
+    "Design ID": "Pedro-CTOR",
+    "VPN": "1017118S",
+    "Primary Color": "",
+    "UPC": "194216204175",
+    "Retail": 599.99,
+    "product_id": "1017118S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Azirah-CTOR",
+    "Size": "7.10' x 9.10'",
+    "Design ID": "Azirah-CTOR",
+    "VPN": "14518S",
+    "Primary Color": "",
+    "UPC": "194216062195",
+    "Retail": 429.99,
+    "product_id": "14518S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14518S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Tidewater-CTOR",
+    "Size": "5' x 8'",
+    "Design ID": "Tidewater-CTOR",
+    "VPN": "1003437S",
+    "Primary Color": "",
+    "UPC": "194216163632",
+    "Retail": 189.99,
+    "product_id": "1003437S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1003437S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Piper-CTOR",
+    "Size": "6.6' x 9.6'",
+    "Design ID": "Piper-CTOR",
+    "VPN": "1017384S",
+    "Primary Color": "",
+    "UPC": "194216205905",
+    "Retail": 299.99,
+    "product_id": "1017384S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Rainier6-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Rainier6-CTOR",
+    "VPN": "1017375S",
+    "Primary Color": "",
+    "UPC": "194216205820",
+    "Retail": 249.99,
+    "product_id": "1017375S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Nicole-CTOR",
+    "Size": "5.3' x 7.6'",
+    "Design ID": "Nicole-CTOR",
+    "VPN": "577945",
+    "Primary Color": "",
+    "UPC": "038698975911",
+    "Retail": 89.99,
+    "product_id": "577945",
+    "Image URL": "https://cdn.homemakers.com/CTOR577945_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Dunkerton6-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Dunkerton6-CTOR",
+    "VPN": "1017337S",
+    "Primary Color": "",
+    "UPC": "194216205462",
+    "Retail": 289.99,
+    "product_id": "1017337S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Lizbeth-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Lizbeth-CTOR",
+    "VPN": "1017475S",
+    "Primary Color": "",
+    "UPC": "038698757999",
+    "Retail": 199.99,
+    "product_id": "1017475S",
+    "Image URL": ""
   },
   {
     "Vendor": "Central Oriental",
     "Collection Name": "Maisie-CTOR",
-    "Size": "2' x 8'",
+    "Size": "9' x 12'",
     "Design ID": "Maisie-CTOR",
-    "VPN": "1006275S",
+    "VPN": "1006274S",
     "Primary Color": "",
-    "UPC": "194216050321",
-    "Retail": 79.99,
-    "product_id": "1006275S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1006275S_A.webp"
+    "UPC": "194216177400",
+    "Retail": 559.99,
+    "product_id": "1006274S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1006274S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Vidda2-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Vidda2-CTOR",
+    "VPN": "1017380S",
+    "Primary Color": "",
+    "UPC": "194216205875",
+    "Retail": 299.99,
+    "product_id": "1017380S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Rainier7-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Rainier7-CTOR",
+    "VPN": "1017373S",
+    "Primary Color": "",
+    "UPC": "194216205806",
+    "Retail": 249.99,
+    "product_id": "1017373S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Longfloats-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Longfloats-CTOR",
+    "VPN": "1017463S",
+    "Primary Color": "",
+    "UPC": "038698846075",
+    "Retail": 199.99,
+    "product_id": "1017463S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Reynell1-CTOR",
+    "Size": "6.7' x 9'",
+    "Design ID": "Reynell1-CTOR",
+    "VPN": "1017366S",
+    "Primary Color": "",
+    "UPC": "194216205745",
+    "Retail": 319.99,
+    "product_id": "1017366S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Cumulus1-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Cumulus1-CTOR",
+    "VPN": "1017365S",
+    "Primary Color": "",
+    "UPC": "194216205721",
+    "Retail": 379.99,
+    "product_id": "1017365S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Gia-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Gia-CTOR",
+    "VPN": "1017342S",
+    "Primary Color": "",
+    "UPC": "194216205493",
+    "Retail": 289.99,
+    "product_id": "1017342S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Lewis-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Lewis-CTOR",
+    "VPN": "1017473S",
+    "Primary Color": "",
+    "UPC": "038698757937",
+    "Retail": 199.99,
+    "product_id": "1017473S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Lalette-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Lalette-CTOR",
+    "VPN": "1017468S",
+    "Primary Color": "",
+    "UPC": "194216051557",
+    "Retail": 199.99,
+    "product_id": "1017468S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Bryson-CTOR",
+    "Size": "9' x 12'",
+    "Design ID": "Bryson-CTOR",
+    "VPN": "1017117S",
+    "Primary Color": "",
+    "UPC": "194216204168",
+    "Retail": 599.99,
+    "product_id": "1017117S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Reynell2-CTOR",
+    "Size": "6.7' x 9'",
+    "Design ID": "Reynell2-CTOR",
+    "VPN": "1017367S",
+    "Primary Color": "",
+    "UPC": "194216205752",
+    "Retail": 319.99,
+    "product_id": "1017367S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Leighton-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Leighton-CTOR",
+    "VPN": "1017362S",
+    "Primary Color": "",
+    "UPC": "194216205691",
+    "Retail": 409.99,
+    "product_id": "1017362S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Neola-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Neola-CTOR",
+    "VPN": "1017261S",
+    "Primary Color": "",
+    "UPC": "194216047024",
+    "Retail": 399.99,
+    "product_id": "1017261S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Rabbit-CTOR",
+    "Size": "6.6' x 9.6'",
+    "Design ID": "Rabbit-CTOR",
+    "VPN": "1017381S",
+    "Primary Color": "",
+    "UPC": "194216205882",
+    "Retail": 279.99,
+    "product_id": "1017381S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Dunkerton4-CTOR",
+    "Size": "6.7' x 9.6'",
+    "Design ID": "Dunkerton4-CTOR",
+    "VPN": "1017340S",
+    "Primary Color": "",
+    "UPC": "194216205509",
+    "Retail": 289.99,
+    "product_id": "1017340S",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Bebel1-CTOR",
+    "Size": "5' x 7'",
+    "Design ID": "Bebel1-CTOR",
+    "VPN": "14069S",
+    "Primary Color": "",
+    "UPC": "194216108763",
+    "Retail": 229.99,
+    "product_id": "14069S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14069S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Tessa1-CTOR",
+    "Size": "8' x 10'",
+    "Design ID": "Tessa1-CTOR",
+    "VPN": "1008637S",
+    "Primary Color": "",
+    "UPC": "194216181162",
+    "Retail": 349.99,
+    "product_id": "1008637S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1008637S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1040566,18 +1040530,6 @@
     "Retail": 189.99,
     "product_id": "474824",
     "Image URL": "https://cdn.homemakers.com/CTOR474824_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Dunkerton5-CTOR",
-    "Size": "5.3' x 7.6'",
-    "Design ID": "Dunkerton5-CTOR",
-    "VPN": "577827",
-    "Primary Color": "",
-    "UPC": "038698975997",
-    "Retail": 89.99,
-    "product_id": "577827",
-    "Image URL": "https://cdn.homemakers.com/CTOR577827_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1040725,18 +1040677,6 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Blakely-CTOR",
-    "Size": "7.10' x 9.10'",
-    "Design ID": "Blakely-CTOR",
-    "VPN": "14545S",
-    "Primary Color": "",
-    "UPC": "194216101306",
-    "Retail": 429.99,
-    "product_id": "14545S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14545S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
     "Collection Name": "Tessa2-CTOR",
     "Size": "8' x 10'",
     "Design ID": "Tessa2-CTOR",
@@ -1040797,39 +1040737,15 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Diamond-CTOR",
+    "Collection Name": "Blakely-CTOR",
     "Size": "7.10' x 9.10'",
-    "Design ID": "Diamond-CTOR",
-    "VPN": "368606",
+    "Design ID": "Blakely-CTOR",
+    "VPN": "14545S",
     "Primary Color": "",
-    "UPC": "038698841117",
-    "Retail": 169.99,
-    "product_id": "368606",
-    "Image URL": "https://cdn.homemakers.com/CTOR368606_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Bebel2-CTOR",
-    "Size": "5' x 7'",
-    "Design ID": "Bebel2-CTOR",
-    "VPN": "14071S",
-    "Primary Color": "",
-    "UPC": "194216108787",
-    "Retail": 229.99,
-    "product_id": "14071S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14071S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Reyna-CTOR",
-    "Size": "5' x 7.6'",
-    "Design ID": "Reyna-CTOR",
-    "VPN": "14562S",
-    "Primary Color": "",
-    "UPC": "194216062164",
-    "Retail": 209.99,
-    "product_id": "14562S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14562S_A.webp"
+    "UPC": "194216101306",
+    "Retail": 429.99,
+    "product_id": "14545S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14545S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1040905,6 +1040821,18 @@
   },
   {
     "Vendor": "Central Oriental",
+    "Collection Name": "Diamond-CTOR",
+    "Size": "7.10' x 9.10'",
+    "Design ID": "Diamond-CTOR",
+    "VPN": "368606",
+    "Primary Color": "",
+    "UPC": "038698841117",
+    "Retail": 169.99,
+    "product_id": "368606",
+    "Image URL": "https://cdn.homemakers.com/CTOR368606_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
     "Collection Name": "Dunkerton3-CTOR",
     "Size": "5.3' x 7.6'",
     "Design ID": "Dunkerton3-CTOR",
@@ -1040914,6 +1040842,30 @@
     "Retail": 89.99,
     "product_id": "577829",
     "Image URL": "https://cdn.homemakers.com/CTOR577829_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Bebel2-CTOR",
+    "Size": "5' x 7'",
+    "Design ID": "Bebel2-CTOR",
+    "VPN": "14071S",
+    "Primary Color": "",
+    "UPC": "194216108787",
+    "Retail": 229.99,
+    "product_id": "14071S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14071S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Reyna-CTOR",
+    "Size": "5' x 7.6'",
+    "Design ID": "Reyna-CTOR",
+    "VPN": "14562S",
+    "Primary Color": "",
+    "UPC": "194216062164",
+    "Retail": 209.99,
+    "product_id": "14562S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14562S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1040989,18 +1040941,6 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Ledyard2-CTOR",
-    "Size": "5.3' x 7.6'",
-    "Design ID": "Ledyard2-CTOR",
-    "VPN": "577933",
-    "Primary Color": "",
-    "UPC": "038698976116",
-    "Retail": 89.99,
-    "product_id": "577933",
-    "Image URL": "https://cdn.homemakers.com/CTOR577933_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
     "Collection Name": "Kylan-CTOR",
     "Size": "7.10' x 9.10'",
     "Design ID": "Kylan-CTOR",
@@ -1041037,15 +1040977,15 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Bebel1-CTOR",
-    "Size": "7.6' x 9.6'",
-    "Design ID": "Bebel1-CTOR",
-    "VPN": "14072S",
+    "Collection Name": "Ledyard2-CTOR",
+    "Size": "5.3' x 7.6'",
+    "Design ID": "Ledyard2-CTOR",
+    "VPN": "577933",
     "Primary Color": "",
-    "UPC": "194216108817",
-    "Retail": 449.99,
-    "product_id": "14072S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14072S_A.webp"
+    "UPC": "038698976116",
+    "Retail": 89.99,
+    "product_id": "577933",
+    "Image URL": "https://cdn.homemakers.com/CTOR577933_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1041142,6 +1041082,54 @@
     "Retail": 89.99,
     "product_id": "577931",
     "Image URL": "https://cdn.homemakers.com/CTOR577931_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Bebel1-CTOR",
+    "Size": "7.6' x 9.6'",
+    "Design ID": "Bebel1-CTOR",
+    "VPN": "14072S",
+    "Primary Color": "",
+    "UPC": "194216108817",
+    "Retail": 449.99,
+    "product_id": "14072S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14072S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Brunsville1-CTOR",
+    "Size": "5.3' x 7.6'",
+    "Design ID": "Brunsville1-CTOR",
+    "VPN": "577831",
+    "Primary Color": "",
+    "UPC": "038698975874",
+    "Retail": 89.99,
+    "product_id": "577831",
+    "Image URL": "https://cdn.homemakers.com/CTOR577831_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Belmont2-CTOR",
+    "Size": "7.6' x 9.6'",
+    "Design ID": "Belmont2-CTOR",
+    "VPN": "678889",
+    "Primary Color": "",
+    "UPC": "194216013845",
+    "Retail": 269.99,
+    "product_id": "678889",
+    "Image URL": ""
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Ledyard2-CTOR",
+    "Size": "7.10' x 9.10'",
+    "Design ID": "Ledyard2-CTOR",
+    "VPN": "577934",
+    "Primary Color": "",
+    "UPC": "038698976123",
+    "Retail": 199.99,
+    "product_id": "577934",
+    "Image URL": "https://cdn.homemakers.com/CTOR577934_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1041301,6 +1041289,30 @@
   },
   {
     "Vendor": "Central Oriental",
+    "Collection Name": "Sianna-CTOR",
+    "Size": "5' x 7.6'",
+    "Design ID": "Sianna-CTOR",
+    "VPN": "14628S",
+    "Primary Color": "",
+    "UPC": "194216066223",
+    "Retail": 209.99,
+    "product_id": "14628S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14628S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Xander-CTOR",
+    "Size": "8' x 10'",
+    "Design ID": "Xander-CTOR",
+    "VPN": "1003500S",
+    "Primary Color": "",
+    "UPC": "194216099146",
+    "Retail": 329.99,
+    "product_id": "1003500S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1003500S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
     "Collection Name": "Angelo2-CTOR",
     "Size": "8' x 10'",
     "Design ID": "Angelo2-CTOR",
@@ -1041337,18 +1041349,6 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Fox-CTOR",
-    "Size": "7.5' x 9.6'",
-    "Design ID": "Fox-CTOR",
-    "VPN": "14394S",
-    "Primary Color": "",
-    "UPC": "194216145652",
-    "Retail": 449.99,
-    "product_id": "14394S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14394S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
     "Collection Name": "Alette2-CTOR",
     "Size": "5' x 7.6'",
     "Design ID": "Alette2-CTOR",
@@ -1041373,18 +1041373,6 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Sianna-CTOR",
-    "Size": "5' x 7.6'",
-    "Design ID": "Sianna-CTOR",
-    "VPN": "14628S",
-    "Primary Color": "",
-    "UPC": "194216066223",
-    "Retail": 209.99,
-    "product_id": "14628S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14628S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
     "Collection Name": "Searcy-CTOR",
     "Size": "5' x 7.6'",
     "Design ID": "Searcy-CTOR",
@@ -1041394,18 +1041382,6 @@
     "Retail": 209.99,
     "product_id": "14682S",
     "Image URL": "https://cdn.homemakers.com/CTOR14682S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Xander-CTOR",
-    "Size": "8' x 10'",
-    "Design ID": "Xander-CTOR",
-    "VPN": "1003500S",
-    "Primary Color": "",
-    "UPC": "194216099146",
-    "Retail": 329.99,
-    "product_id": "1003500S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1003500S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1041445,15 +1041421,15 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Ledyard1-CTOR",
-    "Size": "7.10' x 9.10'",
-    "Design ID": "Ledyard1-CTOR",
-    "VPN": "577932",
+    "Collection Name": "Fox-CTOR",
+    "Size": "7.5' x 9.6'",
+    "Design ID": "Fox-CTOR",
+    "VPN": "14394S",
     "Primary Color": "",
-    "UPC": "038698976109",
-    "Retail": 199.99,
-    "product_id": "577932",
-    "Image URL": "https://cdn.homemakers.com/CTOR577932_A.webp"
+    "UPC": "194216145652",
+    "Retail": 449.99,
+    "product_id": "14394S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14394S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1041493,6 +1041469,42 @@
   },
   {
     "Vendor": "Central Oriental",
+    "Collection Name": "Torin-CTOR",
+    "Size": "8' x 10'",
+    "Design ID": "Torin-CTOR",
+    "VPN": "1006028S",
+    "Primary Color": "",
+    "UPC": "194216165889",
+    "Retail": 429.99,
+    "product_id": "1006028S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1006028S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Callum2-CTOR",
+    "Size": "8' x 10'",
+    "Design ID": "Callum2-CTOR",
+    "VPN": "1008668S",
+    "Primary Color": "",
+    "UPC": "194216181360",
+    "Retail": 489.99,
+    "product_id": "1008668S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1008668S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Farrah2-CTOR",
+    "Size": "5' x 8'",
+    "Design ID": "Farrah2-CTOR",
+    "VPN": "1008633S",
+    "Primary Color": "",
+    "UPC": "194216181063",
+    "Retail": 169.99,
+    "product_id": "1008633S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1008633S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
     "Collection Name": "Lilith-CTOR",
     "Size": "7.10' x 9.10'",
     "Design ID": "Lilith-CTOR",
@@ -1041518,18 +1041530,6 @@
   {
     "Vendor": "Central Oriental",
     "Collection Name": "Torin-CTOR",
-    "Size": "8' x 10'",
-    "Design ID": "Torin-CTOR",
-    "VPN": "1006028S",
-    "Primary Color": "",
-    "UPC": "194216165889",
-    "Retail": 429.99,
-    "product_id": "1006028S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1006028S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Torin-CTOR",
     "Size": "5' x 7'",
     "Design ID": "Torin-CTOR",
     "VPN": "1006026S",
@@ -1041538,30 +1041538,6 @@
     "Retail": 219.99,
     "product_id": "1006026S",
     "Image URL": "https://cdn.homemakers.com/CTOR1006026S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Callum2-CTOR",
-    "Size": "8' x 10'",
-    "Design ID": "Callum2-CTOR",
-    "VPN": "1008668S",
-    "Primary Color": "",
-    "UPC": "194216181360",
-    "Retail": 489.99,
-    "product_id": "1008668S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1008668S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Farrah2-CTOR",
-    "Size": "5' x 8'",
-    "Design ID": "Farrah2-CTOR",
-    "VPN": "1008633S",
-    "Primary Color": "",
-    "UPC": "194216181063",
-    "Retail": 169.99,
-    "product_id": "1008633S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1008633S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1041769,6 +1041745,18 @@
   },
   {
     "Vendor": "Central Oriental",
+    "Collection Name": "Belmont1-CTOR",
+    "Size": "5' x 7'",
+    "Design ID": "Belmont1-CTOR",
+    "VPN": "678892",
+    "Primary Color": "",
+    "UPC": "194216013807",
+    "Retail": 139.99,
+    "product_id": "678892",
+    "Image URL": "https://cdn.homemakers.com/CTOR678892_a.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
     "Collection Name": "Sianna-CTOR",
     "Size": "7.10' x 9.10'",
     "Design ID": "Sianna-CTOR",
@@ -1041778,6 +1041766,18 @@
     "Retail": 429.99,
     "product_id": "14629S",
     "Image URL": "https://cdn.homemakers.com/CTOR14629S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Raquel2-CTOR",
+    "Size": "2.3' x 6'",
+    "Design ID": "Raquel2-CTOR",
+    "VPN": "15351S",
+    "Primary Color": "",
+    "UPC": "194216098880",
+    "Retail": 59.99,
+    "product_id": "15351S",
+    "Image URL": "https://cdn.homemakers.com/CTOR15351S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1041829,18 +1041829,6 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Brunsville2-CTOR",
-    "Size": "7.10' x 9.10'",
-    "Design ID": "Brunsville2-CTOR",
-    "VPN": "577839",
-    "Primary Color": "",
-    "UPC": "038698975867",
-    "Retail": 199.99,
-    "product_id": "577839",
-    "Image URL": "https://cdn.homemakers.com/CTOR577839_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
     "Collection Name": "Ledyard3-CTOR",
     "Size": "5.3' x 7.6'",
     "Design ID": "Ledyard3-CTOR",
@@ -1041850,18 +1041838,6 @@
     "Retail": 89.99,
     "product_id": "577923",
     "Image URL": "https://cdn.homemakers.com/CTOR577923_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Belmont1-CTOR",
-    "Size": "5' x 7'",
-    "Design ID": "Belmont1-CTOR",
-    "VPN": "678892",
-    "Primary Color": "",
-    "UPC": "194216013807",
-    "Retail": 139.99,
-    "product_id": "678892",
-    "Image URL": "https://cdn.homemakers.com/CTOR678892_a.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1041898,18 +1041874,6 @@
     "Retail": 59.99,
     "product_id": "15343S",
     "Image URL": "https://cdn.homemakers.com/CTOR15343S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Raquel2-CTOR",
-    "Size": "2.3' x 6'",
-    "Design ID": "Raquel2-CTOR",
-    "VPN": "15351S",
-    "Primary Color": "",
-    "UPC": "194216098880",
-    "Retail": 59.99,
-    "product_id": "15351S",
-    "Image URL": "https://cdn.homemakers.com/CTOR15351S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1042069,6 +1042033,18 @@
   },
   {
     "Vendor": "Central Oriental",
+    "Collection Name": "Tinsley-CTOR",
+    "Size": "5' x 7.6'",
+    "Design ID": "Tinsley-CTOR",
+    "VPN": "14564S",
+    "Primary Color": "",
+    "UPC": "194216062065",
+    "Retail": 209.99,
+    "product_id": "14564S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14564S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
     "Collection Name": "Amara-CTOR",
     "Size": "7.10' x 9.10'",
     "Design ID": "Amara-CTOR",
@@ -1042102,18 +1042078,6 @@
     "Retail": 269.99,
     "product_id": "678893",
     "Image URL": "https://cdn.homemakers.com/CTOR678893_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Tinsley-CTOR",
-    "Size": "5' x 7.6'",
-    "Design ID": "Tinsley-CTOR",
-    "VPN": "14564S",
-    "Primary Color": "",
-    "UPC": "194216062065",
-    "Retail": 209.99,
-    "product_id": "14564S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14564S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1042249,6 +1042213,18 @@
   },
   {
     "Vendor": "Central Oriental",
+    "Collection Name": "Lylah-CTOR",
+    "Size": "5' x 7.6'",
+    "Design ID": "Lylah-CTOR",
+    "VPN": "14559S",
+    "Primary Color": "",
+    "UPC": "194216062102",
+    "Retail": 209.99,
+    "product_id": "14559S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14559S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
     "Collection Name": "Dayla-CTOR",
     "Size": "8' x 10'",
     "Design ID": "Dayla-CTOR",
@@ -1042273,6 +1042249,18 @@
   },
   {
     "Vendor": "Central Oriental",
+    "Collection Name": "Farrah1-CTOR",
+    "Size": "5' x 8'",
+    "Design ID": "Farrah1-CTOR",
+    "VPN": "1008627S",
+    "Primary Color": "",
+    "UPC": "194216181056",
+    "Retail": 169.99,
+    "product_id": "1008627S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1008627S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
     "Collection Name": "Longfloats-CTOR",
     "Size": "7.10' x 9.10'",
     "Design ID": "Longfloats-CTOR",
@@ -1042285,15 +1042273,15 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Lylah-CTOR",
+    "Collection Name": "Corso Azzurro3-CTOR",
     "Size": "5' x 7.6'",
-    "Design ID": "Lylah-CTOR",
-    "VPN": "14559S",
+    "Design ID": "Corso Azzurro3-CTOR",
+    "VPN": "678895",
     "Primary Color": "",
-    "UPC": "194216062102",
-    "Retail": 209.99,
-    "product_id": "14559S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14559S_A.webp"
+    "UPC": "038698867803",
+    "Retail": 99.99,
+    "product_id": "678895",
+    "Image URL": "https://cdn.homemakers.com/CTOR678895_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1042321,15 +1042309,15 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Farrah1-CTOR",
+    "Collection Name": "Angelo2-CTOR",
     "Size": "5' x 8'",
-    "Design ID": "Farrah1-CTOR",
-    "VPN": "1008627S",
+    "Design ID": "Angelo2-CTOR",
+    "VPN": "1003453S",
     "Primary Color": "",
-    "UPC": "194216181056",
-    "Retail": 169.99,
-    "product_id": "1008627S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1008627S_A.webp"
+    "UPC": "194216163694",
+    "Retail": 209.99,
+    "product_id": "1003453S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1003453S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1042342,18 +1042330,6 @@
     "Retail": 269.99,
     "product_id": "678883",
     "Image URL": "https://cdn.homemakers.com/CTOR678883_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Corso Azzurro3-CTOR",
-    "Size": "5' x 7.6'",
-    "Design ID": "Corso Azzurro3-CTOR",
-    "VPN": "678895",
-    "Primary Color": "",
-    "UPC": "038698867803",
-    "Retail": 99.99,
-    "product_id": "678895",
-    "Image URL": "https://cdn.homemakers.com/CTOR678895_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1042405,6 +1042381,18 @@
   },
   {
     "Vendor": "Central Oriental",
+    "Collection Name": "Searcy-CTOR",
+    "Size": "7.10' x 9.10'",
+    "Design ID": "Searcy-CTOR",
+    "VPN": "14685S",
+    "Primary Color": "",
+    "UPC": "194216093748",
+    "Retail": 429.99,
+    "product_id": "14685S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14685S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
     "Collection Name": "Armonia-CTOR",
     "Size": "5' x 8'",
     "Design ID": "Armonia-CTOR",
@@ -1042414,18 +1042402,6 @@
     "Retail": 209.99,
     "product_id": "1003459S",
     "Image URL": "https://cdn.homemakers.com/CTOR1003459S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Angelo2-CTOR",
-    "Size": "5' x 8'",
-    "Design ID": "Angelo2-CTOR",
-    "VPN": "1003453S",
-    "Primary Color": "",
-    "UPC": "194216163694",
-    "Retail": 209.99,
-    "product_id": "1003453S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1003453S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1042453,6 +1042429,18 @@
   },
   {
     "Vendor": "Central Oriental",
+    "Collection Name": "Dalan-CTOR",
+    "Size": "8' x 10'",
+    "Design ID": "Dalan-CTOR",
+    "VPN": "1002896S",
+    "Primary Color": "",
+    "UPC": "194216008889",
+    "Retail": 189.99,
+    "product_id": "1002896S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1002896S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
     "Collection Name": "Tess-CTOR",
     "Size": "5' x 7'",
     "Design ID": "Tess-CTOR",
@@ -1042477,30 +1042465,6 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Bebel1-CTOR",
-    "Size": "5' x 7'",
-    "Design ID": "Bebel1-CTOR",
-    "VPN": "14069S",
-    "Primary Color": "",
-    "UPC": "194216108763",
-    "Retail": 229.99,
-    "product_id": "14069S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14069S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Searcy-CTOR",
-    "Size": "7.10' x 9.10'",
-    "Design ID": "Searcy-CTOR",
-    "VPN": "14685S",
-    "Primary Color": "",
-    "UPC": "194216093748",
-    "Retail": 429.99,
-    "product_id": "14685S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14685S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
     "Collection Name": "Kesden-CTOR",
     "Size": "5' x 8'",
     "Design ID": "Kesden-CTOR",
@@ -1042513,15 +1042477,15 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Dalan-CTOR",
-    "Size": "8' x 10'",
-    "Design ID": "Dalan-CTOR",
-    "VPN": "1002896S",
+    "Collection Name": "Neville2-CTOR",
+    "Size": "5' x 8'",
+    "Design ID": "Neville2-CTOR",
+    "VPN": "1003451S",
     "Primary Color": "",
-    "UPC": "194216008889",
-    "Retail": 189.99,
-    "product_id": "1002896S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1002896S_A.webp"
+    "UPC": "194216163670",
+    "Retail": 139.99,
+    "product_id": "1003451S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1003451S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1042585,30 +1042549,6 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Neville2-CTOR",
-    "Size": "5' x 8'",
-    "Design ID": "Neville2-CTOR",
-    "VPN": "1003451S",
-    "Primary Color": "",
-    "UPC": "194216163670",
-    "Retail": 139.99,
-    "product_id": "1003451S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1003451S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Tessa1-CTOR",
-    "Size": "8' x 10'",
-    "Design ID": "Tessa1-CTOR",
-    "VPN": "1008637S",
-    "Primary Color": "",
-    "UPC": "194216181162",
-    "Retail": 349.99,
-    "product_id": "1008637S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1008637S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
     "Collection Name": "Santine-CTOR",
     "Size": "8' x 10'",
     "Design ID": "Santine-CTOR",
@@ -1042618,6 +1042558,66 @@
     "Retail": 349.99,
     "product_id": "1008590S",
     "Image URL": "https://cdn.homemakers.com/CTOR1008590S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Belgian1-CTOR",
+    "Size": "5' x 7'",
+    "Design ID": "Belgian1-CTOR",
+    "VPN": "14396S",
+    "Primary Color": "",
+    "UPC": "194216145430",
+    "Retail": 229.99,
+    "product_id": "14396S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14396S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Dunkerton5-CTOR",
+    "Size": "5.3' x 7.6'",
+    "Design ID": "Dunkerton5-CTOR",
+    "VPN": "577827",
+    "Primary Color": "",
+    "UPC": "038698975997",
+    "Retail": 89.99,
+    "product_id": "577827",
+    "Image URL": "https://cdn.homemakers.com/CTOR577827_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Ledyard1-CTOR",
+    "Size": "7.10' x 9.10'",
+    "Design ID": "Ledyard1-CTOR",
+    "VPN": "577932",
+    "Primary Color": "",
+    "UPC": "038698976109",
+    "Retail": 199.99,
+    "product_id": "577932",
+    "Image URL": "https://cdn.homemakers.com/CTOR577932_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Brunsville2-CTOR",
+    "Size": "7.10' x 9.10'",
+    "Design ID": "Brunsville2-CTOR",
+    "VPN": "577839",
+    "Primary Color": "",
+    "UPC": "038698975867",
+    "Retail": 199.99,
+    "product_id": "577839",
+    "Image URL": "https://cdn.homemakers.com/CTOR577839_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Maisie-CTOR",
+    "Size": "2' x 8'",
+    "Design ID": "Maisie-CTOR",
+    "VPN": "1006275S",
+    "Primary Color": "",
+    "UPC": "194216050321",
+    "Retail": 79.99,
+    "product_id": "1006275S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1006275S_A.webp"
   },
   {
     "Vendor": "LR Home",
@@ -1042666,18 +1042666,6 @@
     "Retail": 89.99,
     "product_id": "1011958S",
     "Image URL": "https://cdn.homemakers.com/LRHM1011958S_A.webp"
-  },
-  {
-    "Vendor": "LR Home",
-    "Collection Name": "Westport2-LRHM",
-    "Size": "5' x 7'",
-    "Design ID": "Westport2-LRHM",
-    "VPN": "1011956S",
-    "Primary Color": "",
-    "UPC": "840309520287",
-    "Retail": 89.99,
-    "product_id": "1011956S",
-    "Image URL": "https://cdn.homemakers.com/LRHM1011956S_A.webp"
   },
   {
     "Vendor": "LR Home",
@@ -1042738,6 +1042726,18 @@
     "Retail": 1099.99,
     "product_id": "1015579S",
     "Image URL": ""
+  },
+  {
+    "Vendor": "LR Home",
+    "Collection Name": "Westport2-LRHM",
+    "Size": "5' x 7'",
+    "Design ID": "Westport2-LRHM",
+    "VPN": "1011956S",
+    "Primary Color": "",
+    "UPC": "840309520287",
+    "Retail": 89.99,
+    "product_id": "1011956S",
+    "Image URL": "https://cdn.homemakers.com/LRHM1011956S_A.webp"
   },
   {
     "Vendor": "LR Home",
@@ -1042825,15 +1042825,15 @@
   },
   {
     "Vendor": "LR Home",
-    "Collection Name": "Captiva3-LRHM",
-    "Size": "5' x 7'",
-    "Design ID": "Captiva3-LRHM",
-    "VPN": "1011920S",
+    "Collection Name": "Castillo-LRHM",
+    "Size": "4' x 6.6'",
+    "Design ID": "Castillo-LRHM",
+    "VPN": "1015584S",
     "Primary Color": "",
-    "UPC": "843948989361",
-    "Retail": 99.99,
-    "product_id": "1011920S",
-    "Image URL": "https://cdn.homemakers.com/LRHM1011920S_A.webp"
+    "UPC": "840309545594",
+    "Retail": 179.99,
+    "product_id": "1015584S",
+    "Image URL": ""
   },
   {
     "Vendor": "LR Home",
@@ -1042898,6 +1042898,18 @@
   {
     "Vendor": "LR Home",
     "Collection Name": "Captiva3-LRHM",
+    "Size": "5' x 7'",
+    "Design ID": "Captiva3-LRHM",
+    "VPN": "1011920S",
+    "Primary Color": "",
+    "UPC": "843948989361",
+    "Retail": 99.99,
+    "product_id": "1011920S",
+    "Image URL": "https://cdn.homemakers.com/LRHM1011920S_A.webp"
+  },
+  {
+    "Vendor": "LR Home",
+    "Collection Name": "Captiva3-LRHM",
     "Size": "7.9' x 9.5'",
     "Design ID": "Captiva3-LRHM",
     "VPN": "1011919S",
@@ -1042918,18 +1042930,6 @@
     "Retail": 99.99,
     "product_id": "1011913S",
     "Image URL": "https://cdn.homemakers.com/LRHM1011913S_A.webp"
-  },
-  {
-    "Vendor": "LR Home",
-    "Collection Name": "Castillo-LRHM",
-    "Size": "4' x 6.6'",
-    "Design ID": "Castillo-LRHM",
-    "VPN": "1015584S",
-    "Primary Color": "",
-    "UPC": "840309545594",
-    "Retail": 179.99,
-    "product_id": "1015584S",
-    "Image URL": ""
   },
   {
     "Vendor": "LR Home",
@@ -1043053,6 +1043053,18 @@
   },
   {
     "Vendor": "LR Home",
+    "Collection Name": "Asbury3-LRHM",
+    "Size": "5' x 7.9'",
+    "Design ID": "Asbury3-LRHM",
+    "VPN": "1011908S",
+    "Primary Color": "",
+    "UPC": "840309524704",
+    "Retail": 279.99,
+    "product_id": "1011908S",
+    "Image URL": "https://cdn.homemakers.com/LRHM1011908S_A.webp"
+  },
+  {
+    "Vendor": "LR Home",
     "Collection Name": "Catalina-LRHM",
     "Size": "5' x 7'",
     "Design ID": "Catalina-LRHM",
@@ -1043098,18 +1043110,6 @@
     "Retail": 329.99,
     "product_id": "1015576S",
     "Image URL": ""
-  },
-  {
-    "Vendor": "LR Home",
-    "Collection Name": "Asbury3-LRHM",
-    "Size": "5' x 7.9'",
-    "Design ID": "Asbury3-LRHM",
-    "VPN": "1011908S",
-    "Primary Color": "",
-    "UPC": "840309524704",
-    "Retail": 279.99,
-    "product_id": "1011908S",
-    "Image URL": "https://cdn.homemakers.com/LRHM1011908S_A.webp"
   },
   {
     "Vendor": "LR Home",
