@@ -1038577,18 +1038577,6 @@
   },
   {
     "Vendor": "Ashley",
-    "Collection Name": "Farrendale",
-    "Size": "8' x 10'",
-    "Design ID": "Farrendale",
-    "VPN": "1006467S",
-    "Primary Color": "",
-    "UPC": "024052933802",
-    "Retail": 179.99,
-    "product_id": "1006467S",
-    "Image URL": "https://cdn.homemakers.com/ASHY1006467S_A.webp"
-  },
-  {
-    "Vendor": "Ashley",
     "Collection Name": "Avanworths",
     "Size": "5.2' x 7'",
     "Design ID": "Avanworths",
@@ -1038598,6 +1038586,18 @@
     "Retail": 89.99,
     "product_id": "1013682S",
     "Image URL": "https://cdn.homemakers.com/ASHY1013682S_A.webp"
+  },
+  {
+    "Vendor": "Ashley",
+    "Collection Name": "Farrendale",
+    "Size": "8' x 10'",
+    "Design ID": "Farrendale",
+    "VPN": "1006467S",
+    "Primary Color": "",
+    "UPC": "024052933802",
+    "Retail": 179.99,
+    "product_id": "1006467S",
+    "Image URL": "https://cdn.homemakers.com/ASHY1006467S_A.webp"
   },
   {
     "Vendor": "Ashley",
@@ -1042261,18 +1042261,6 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Shore2-CTOR",
-    "Size": "6.6' x 9.6'",
-    "Design ID": "Shore2-CTOR",
-    "VPN": "1017360S",
-    "Primary Color": "",
-    "UPC": "194216205677",
-    "Retail": 339.99,
-    "product_id": "1017360S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1017360S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
     "Collection Name": "Dunkerton5-CTOR",
     "Size": "5.3' x 7.6'",
     "Design ID": "Dunkerton5-CTOR",
@@ -1042438,6 +1042426,18 @@
     "Retail": 719.99,
     "product_id": "1014025S",
     "Image URL": "https://cdn.homemakers.com/CTOR1014025S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Shore2-CTOR",
+    "Size": "6.6' x 9.6'",
+    "Design ID": "Shore2-CTOR",
+    "VPN": "1017360S",
+    "Primary Color": "",
+    "UPC": "194216205677",
+    "Retail": 339.99,
+    "product_id": "1017360S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1017360S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1042609,18 +1042609,6 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Amara-CTOR",
-    "Size": "7.10' x 9.10'",
-    "Design ID": "Amara-CTOR",
-    "VPN": "14625S",
-    "Primary Color": "",
-    "UPC": "194216054985",
-    "Retail": 429.99,
-    "product_id": "14625S",
-    "Image URL": "https://cdn.homemakers.com/CTOR14625S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
     "Collection Name": "Chantal2-CTOR",
     "Size": "5' x 8'",
     "Design ID": "Chantal2-CTOR",
@@ -1042645,30 +1042633,6 @@
   },
   {
     "Vendor": "Central Oriental",
-    "Collection Name": "Brigitta-CTOR",
-    "Size": "8' x 10'",
-    "Design ID": "Brigitta-CTOR",
-    "VPN": "1003487S",
-    "Primary Color": "",
-    "UPC": "194216140794",
-    "Retail": 289.99,
-    "product_id": "1003487S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1003487S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Cruz-CTOR",
-    "Size": "5' x 8'",
-    "Design ID": "Cruz-CTOR",
-    "VPN": "1003484S",
-    "Primary Color": "",
-    "UPC": "194216140664",
-    "Retail": 139.99,
-    "product_id": "1003484S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1003484S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
     "Collection Name": "Malva-CTOR",
     "Size": "8' x 10'",
     "Design ID": "Malva-CTOR",
@@ -1042690,18 +1042654,6 @@
     "Retail": 289.99,
     "product_id": "1003485S",
     "Image URL": "https://cdn.homemakers.com/CTOR1003485S_A.webp"
-  },
-  {
-    "Vendor": "Central Oriental",
-    "Collection Name": "Winsley-CTOR",
-    "Size": "5' x 8'",
-    "Design ID": "Winsley-CTOR",
-    "VPN": "1003482S",
-    "Primary Color": "",
-    "UPC": "038698980243",
-    "Retail": 189.99,
-    "product_id": "1003482S",
-    "Image URL": "https://cdn.homemakers.com/CTOR1003482S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1042945,6 +1042897,18 @@
   },
   {
     "Vendor": "Central Oriental",
+    "Collection Name": "Amara-CTOR",
+    "Size": "7.10' x 9.10'",
+    "Design ID": "Amara-CTOR",
+    "VPN": "14625S",
+    "Primary Color": "",
+    "UPC": "194216054985",
+    "Retail": 429.99,
+    "product_id": "14625S",
+    "Image URL": "https://cdn.homemakers.com/CTOR14625S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
     "Collection Name": "Silas-CTOR",
     "Size": "5' x 7.6'",
     "Design ID": "Silas-CTOR",
@@ -1043002,6 +1042966,42 @@
     "Retail": 59.99,
     "product_id": "15345S",
     "Image URL": "https://cdn.homemakers.com/CTOR15345S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Brigitta-CTOR",
+    "Size": "8' x 10'",
+    "Design ID": "Brigitta-CTOR",
+    "VPN": "1003487S",
+    "Primary Color": "",
+    "UPC": "194216140794",
+    "Retail": 289.99,
+    "product_id": "1003487S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1003487S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Cruz-CTOR",
+    "Size": "5' x 8'",
+    "Design ID": "Cruz-CTOR",
+    "VPN": "1003484S",
+    "Primary Color": "",
+    "UPC": "194216140664",
+    "Retail": 139.99,
+    "product_id": "1003484S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1003484S_A.webp"
+  },
+  {
+    "Vendor": "Central Oriental",
+    "Collection Name": "Winsley-CTOR",
+    "Size": "5' x 8'",
+    "Design ID": "Winsley-CTOR",
+    "VPN": "1003482S",
+    "Primary Color": "",
+    "UPC": "038698980243",
+    "Retail": 189.99,
+    "product_id": "1003482S",
+    "Image URL": "https://cdn.homemakers.com/CTOR1003482S_A.webp"
   },
   {
     "Vendor": "Central Oriental",
@@ -1043473,18 +1043473,6 @@
   },
   {
     "Vendor": "LR Home",
-    "Collection Name": "Asbury2-LRHM",
-    "Size": "7.9' x 9.9'",
-    "Design ID": "Asbury2-LRHM",
-    "VPN": "1011907S",
-    "Primary Color": "",
-    "UPC": "840309524674",
-    "Retail": 559.99,
-    "product_id": "1011907S",
-    "Image URL": "https://cdn.homemakers.com/LRHM1011907S_A.webp"
-  },
-  {
-    "Vendor": "LR Home",
     "Collection Name": "Ambrose-LRHM",
     "Size": "9' x 12'",
     "Design ID": "Ambrose-LRHM",
@@ -1043494,6 +1043482,18 @@
     "Retail": 839.99,
     "product_id": "1015578S",
     "Image URL": "https://cdn.homemakers.com/LRHM1015578S_A.webp"
+  },
+  {
+    "Vendor": "LR Home",
+    "Collection Name": "Asbury2-LRHM",
+    "Size": "7.9' x 9.9'",
+    "Design ID": "Asbury2-LRHM",
+    "VPN": "1011907S",
+    "Primary Color": "",
+    "UPC": "840309524674",
+    "Retail": 559.99,
+    "product_id": "1011907S",
+    "Image URL": "https://cdn.homemakers.com/LRHM1011907S_A.webp"
   },
   {
     "Vendor": "LR Home",
